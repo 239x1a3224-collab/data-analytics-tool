@@ -1,0 +1,11 @@
+Date,Region,Product,Sales,Profit,Discount
+2023-01-01,North,Laptop,1200.50,300.00,0.1
+2023-01-02,South,Tablet,450.00,100.50,0.05
+2023-01-03,East,Desktop,850.00,200.00,0.15
+2023-01-04,West,Smartphone,600.00,150.00,0.0
+2023-01-05,North,Tablet,460.00,110.00,0.05
+2023-01-06,South,Laptop,1150.00,280.00,0.1
+2023-01-07,East,Smartphone,620.00,160.00,0.0
+2023-01-08,West,Desktop,900.00,210.00,0.1
+2023-01-09,North,Smartphone,580.00,140.00,0.05
+2023-01-10,South,Desktop,820.00,190.00,0.15

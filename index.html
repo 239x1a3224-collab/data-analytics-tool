@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Data Analytics</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dark-mode">
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <h1 class="logo">NEON<br><span class="accent-purple">ANALYTICS</span></h1>
+            
+            <div class="upload-section">
+                <input type="file" id="csv-upload" accept=".csv" hidden>
+                <label for="csv-upload" class="btn btn-outline-cyan">UPLOAD CSV</label>
+                <div id="upload-status" class="status-text">No file loaded</div>
+            </div>
+
+            <div class="controls-section">
+                <h3>Controls</h3>
+                <div class="control-group">
+                    <label>Search:</label>
+                    <input type="text" id="search-input" class="glass-input" placeholder="Search data...">
+                </div>
+                
+                <div class="control-group">
+                    <label>Export:</label>
+                    <button id="export-btn" class="btn btn-outline-purple">EXPORT CSV</button>
+                </div>
+                
+                <div class="control-group">
+                    <label>Theme:</label>
+                    <button id="theme-toggle" class="btn btn-solid">TOGGLE LIGHT MODE</button>
+                </div>
+            </div>
+
+            <div class="ai-insights-panel">
+                <h3>AI Insights <span class="pulse-dot"></span></h3>
+                <div id="ai-text" class="insight-text">Upload a dataset to generate AI insights.</div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Stats Row -->
+            <section class="stats-row" id="stats-container">
+                <!-- Stat Cards will be injected here -->
+                <div class="stat-card glass-panel placeholder-stat"><div class="stat-title">AWAITING DATA</div><div class="stat-value">--</div></div>
+                <div class="stat-card glass-panel placeholder-stat"><div class="stat-title">AWAITING DATA</div><div class="stat-value">--</div></div>
+                <div class="stat-card glass-panel placeholder-stat"><div class="stat-title">AWAITING DATA</div><div class="stat-value">--</div></div>
+                <div class="stat-card glass-panel placeholder-stat"><div class="stat-title">AWAITING DATA</div><div class="stat-value">--</div></div>
+            </section>
+
+            <!-- Data Table Viewer -->
+            <section class="data-viewer glass-panel">
+                <div class="panel-header">
+                    <h2>Data Viewer</h2>
+                    <span id="record-count" class="record-count">0 records</span>
+                </div>
+                <div class="table-responsive">
+                    <table id="data-table">
+                        <thead>
+                            <tr id="table-head">
+                                <th>Please upload a CSV file to view data.</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <!-- Data rows will be injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Visualization Area -->
+            <section class="visualizer glass-panel">
+                <div class="visualizer-controls">
+                    <h2>Visualizer</h2>
+                    <div class="chart-options">
+                        <select id="chart-type" class="glass-select">
+                            <option value="scatter">Scatter Plot</option>
+                            <option value="bar">Bar Chart</option>
+                            <option value="pie">Pie Chart</option>
+                            <option value="line">Line Chart</option>
+                        </select>
+                        <select id="x-axis-select" class="glass-select">
+                            <option value="">X Axis</option>
+                        </select>
+                        <select id="y-axis-select" class="glass-select">
+                            <option value="">Y Axis</option>
+                        </select>
+                        <button id="generate-chart-btn" class="btn btn-outline-cyan">GENERATE CHART</button>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="mainChart"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
